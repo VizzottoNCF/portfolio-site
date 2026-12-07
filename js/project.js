@@ -1,8 +1,38 @@
-// Filled from vizzotto.itch.io. Entries marked TODO need your input (mainly your role and skills).
-// Cover/gallery images hotlink to itch.io for now; download them into /img when you can.
-const TODO = { en: "TODO: describe what you did on this project.", pt: "TODO: descreva o que você fez neste projeto." };
+const TODO = { en: "TODO: project description.", pt: "TODO: descrição do projeto." };
 
 const PROJECTS = [
+  {
+    id: "druids-tragedy",
+    title: "Druid's Tragedy",
+    cover: "https://img.itch.zone/aW1nLzMyNjgwMTA0LnBuZw==/315x250%23c/1iOvPJ.png",
+    images: ["https://img.itch.zone/aW1hZ2UvNTQyMzUwOS8zMjY4MTQzMy5wbmc=/347x500/wEzL43.png", "https://img.itch.zone/aW1hZ2UvNTQyMzUwOS8zMjY4MTQ0MC5wbmc=/347x500/YVvEwc.png"],
+    summary: { 
+      en: "Deck builder featuring randomized maps and rewards on every run built to test the player's motor coordination, reflexes and strategic thinking.", 
+      pt: "Deck Builder com mapas e recompensas randomizadas com o proposito de exigir da coordenação motora, reflexo e pensamento estratégico do jogador." },
+    description: {
+      en: "Play as a druid hunting down the mastermind behind the forest's corruption, battling corrupted plants and animals in their most twisted forms.",
+      pt: "Jogue como uma druida que busca encontrar a pessoa responsável pela corrupção da floresta, para isso, terá de enfrentar plantas e animais em sua forma mais perversa."
+    },
+    role: TODO,
+    skills: ["Unity", "Event Driven Programming"],
+    links: [{ label: "Play on itch.io", url: "url" }]
+  },
+  {
+    id: "arcana",
+    title: "Arcana",
+    cover: "https://img.itch.zone/aW1nLzMzNDY5MjA3LnBuZw==/315x250%23c/KXibA7.png",
+    images: ["ttps://img.itch.zone/aW1nLzMzNDY5MjA3LnBuZw==/315x250%23c/KXibA7.png"],
+    summary: { 
+      en: "A metroidvania that explores the narrative capacities of non-verbal storytelling.", 
+      pt: "Um metroidvania que explora as capacidades da narrativa não verbal." },
+    description: {
+      en: "The player is a travelling mage that is trying to stop a natural disaster from wiping out the continent.",
+      pt: "O jogador é um mago viajante que está tentando impedir um desastre natural de destruir o continente."
+    },
+    role: { en: "Solo Developer", pt: "Desenvolvimento Solo" },
+    skills: ["Unity", "Data-Driven Programming", "Narrative Design", "2D Art"],
+    links: [{ label: "Play on itch.io", url: "https://vizzotto.itch.io/arcana" }]
+  }, 
   {
     id: "total-domination",
     title: "Total Domination",
@@ -17,6 +47,20 @@ const PROJECTS = [
     role: { en: "Lead Developer and Programmer", pt: "Líder de Desenvolvimento e Programador" },
     skills: ["Unity", "C#", "Team Management"],
     links: [{ label: "Play on itch.io", url: "https://vizzotto.itch.io/total-domination" }]
+  },
+  {
+    id: "para-sempre-aqui",
+    title: "Para Sempre Aqui",
+    cover: "https://img.itch.zone/aW1nLzIzNTQ3Nzc4LnBuZw==/315x250%23c/GDkT1p.png",
+    images: ["https://img.itch.zone/aW1nLzIzNTQ3OTY1LnBuZw==/original/bO1f9y.png"],
+    summary: { en: "Survival game about the purgatory of your choices.", pt: "Jogo de sobrevivência sobre o purgatório das suas escolhas." },
+    description: {
+      en: "Try to survive the purgatory of your choices. Winner of GameJamUFN 2025.2 (theme: \"You Shouldn't Be Here\").",
+      pt: "Tente resistir o purgatório de suas escolhas. Vencedor da GameJamUFN 2025.2 (tema: \"Você não devia estar aqui\")."
+    },
+    role: { en: "Lead Developer and Programmer", pt: "Líder de Desenvolvimento e Programador" },
+    skills: ["Unity3D", "C#", "Team Management"],
+    links: [{ label: "Play on itch.io", url: "https://sunnylikebirds.itch.io/para-sempre-aqui" }]
   },
   {
     id: "miau",
@@ -54,23 +98,6 @@ const PROJECTS = [
     skills: ["GameMaker Studio 2", "Bullet heaven", "Team Cooperation"],
     links: [{ label: "Download on itch.io", url: "https://vizzotto.itch.io/spider-heaven" }]
   },
-  {
-    id: "ecos-do-passado",
-    title: "Gama D'Eça: Ecos do Passado",
-    cover: "https://img.itch.zone/aW1nLzE4NjIzMDExLnBuZw==/original/CJVKkJ.png",
-    images: [
-      "https://img.itch.zone/aW1nLzE4NjIzMDExLnBuZw==/original/CJVKkJ.png",
-      "https://img.itch.zone/aW1nLzE4NjIyNjQ3LnBuZw==/original/Z0CvJp.png"
-    ],
-    summary: { en: "Game made in cooperation with local museum Gama D'Eça.", pt: "Jogo feito em colaboração com museu local Gama D'Eça." },
-    description: {
-      en: "Your friends dare you to explore a small museum alone at night after rumors of ghosts. Meet its residents and help them with their requests.",
-      pt: "Ouvindo rumores de fantasmas em um pequeno museu, seus amigos te desafiam a explorá-lo sozinho durante a noite. Descubra os residentes e ajude-os com seus pedidos."
-    },
-    role: { en: "Lead Developerm, Programmer and Sound Design", pt: "Líder de Desenvolvimento, Programador e Design Sonoro" },
-    skills: ["Unity3D", "C#", "3D Modelling Integration"],
-    links: [{ label: "Download on itch.io", url: "https://vizzotto.itch.io/ecos-do-passado" }]
-  },
   /*{
     id: "soul-fall",
     title: "Soul Fall",
@@ -78,17 +105,17 @@ const PROJECTS = [
     images: [
       "https://img.itch.zone/aW1nLzE3MTExMzY5LnBuZw==/original/od87c7.png",
       "https://img.itch.zone/aW1nLzE3MTA2MjM1LnBuZw==/original/unZnGh.png"
-    ],
+      ],
     summary: { en: "Point & click puzzle from a game jam (on hold).", pt: "Puzzle point & click de game jam (em pausa)." },
     description: {
       en: "Made for the Ctrl Alt Frame game jam with the themes \"Everything is energy\" and \"Between the Stars and the Secrets of the Night\". Unfinished: there is no content past the caves.",
       pt: "Feito para a game jam Ctrl Alt Frame com os temas \"Tudo é energia\" e \"Entre as Estrelas e os Segredos da Noite\". Não finalizado: não há conteúdo implementado das cavernas em diante."
-    },
+      },
     role: TODO,
     skills: ["Point & click", "Puzzle design", "Teamwork"],
     links: [{ label: "Download on itch.io", url: "https://vizzotto.itch.io/soul-fall" }]
-  },*/
-  {
+    },*/
+    {
     id: "name-game",
     title: "name-game",
     cover: "https://img.itch.zone/aW1nLzI0MjgyMjA5LnBuZw==/original/XV1LzK.png",
@@ -119,19 +146,23 @@ const PROJECTS = [
     skills: ["Unity3D", "C#", "Level Design", "Puzzle design"],
     links: [{ label: "Play on itch.io", url: "https://vizzotto.itch.io/codebreach" }]
   },
+  
   {
-    id: "para-sempre-aqui",
-    title: "Para Sempre Aqui",
-    cover: "https://img.itch.zone/aW1nLzIzNTQ3Nzc4LnBuZw==/315x250%23c/GDkT1p.png",
-    images: ["https://img.itch.zone/aW1nLzIzNTQ3OTY1LnBuZw==/original/bO1f9y.png"],
-    summary: { en: "Survival game about the purgatory of your choices.", pt: "Jogo de sobrevivência sobre o purgatório das suas escolhas." },
+    id: "ecos-do-passado",
+    title: "Gama D'Eça: Ecos do Passado",
+    cover: "https://img.itch.zone/aW1nLzE4NjIzMDExLnBuZw==/original/CJVKkJ.png",
+    images: [
+      "https://img.itch.zone/aW1nLzE4NjIzMDExLnBuZw==/original/CJVKkJ.png",
+      "https://img.itch.zone/aW1nLzE4NjIyNjQ3LnBuZw==/original/Z0CvJp.png"
+    ],
+    summary: { en: "Game made in cooperation with local museum Gama D'Eça.", pt: "Jogo feito em colaboração com museu local Gama D'Eça." },
     description: {
-      en: "Try to survive the purgatory of your choices. Winner of GameJamUFN 2025.2 (theme: \"You Shouldn't Be Here\").",
-      pt: "Tente resistir o purgatório de suas escolhas. Vencedor da GameJamUFN 2025.2 (tema: \"Você não devia estar aqui\")."
+      en: "Your friends dare you to explore a small museum alone at night after rumors of ghosts. Meet its residents and help them with their requests.",
+      pt: "Ouvindo rumores de fantasmas em um pequeno museu, seus amigos te desafiam a explorá-lo sozinho durante a noite. Descubra os residentes e ajude-os com seus pedidos."
     },
-    role: { en: "Lead Developer and Programmer", pt: "Líder de Desenvolvimento e Programador" },
-    skills: ["Unity3D", "C#", "Team Management"],
-    links: [{ label: "Play on itch.io", url: "https://sunnylikebirds.itch.io/para-sempre-aqui" }]
+    role: { en: "Lead Developerm, Programmer and Sound Design", pt: "Líder de Desenvolvimento, Programador e Design Sonoro" },
+    skills: ["Unity3D", "C#", "3D Modelling Integration"],
+    links: [{ label: "Download on itch.io", url: "https://vizzotto.itch.io/ecos-do-passado" }]
   },
   /*
   {
@@ -143,10 +174,11 @@ const PROJECTS = [
     description: {
       en: "description 1.",
       pt: "description 2."
-    },
-    role: { en: "Programmer", pt: "Programador" },
-    skills: ["Java", "Jira", "Agile Development"],
-  }
+      },
+      role: { en: "Programmer", pt: "Programador" },
+      skills: ["Java", "Jira", "Agile Development"],
+  },
+
   {
     id: "last-laugh",
     title: "Last Laugh",
